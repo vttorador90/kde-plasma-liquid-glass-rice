@@ -24,7 +24,7 @@ O pacote visual está em [`visual.tar.xz`](visual.tar.xz). O script `aplicar-ric
 
 **Recomendado:** leia primeiro o [guia completo de instalação](docs/GUIA-DE-INSTALACAO.md), especialmente a seção de backup e restauração.
 
-1. Baixe ou clone o repositório. Se ele ainda estiver privado, sua conta precisa ter acesso:
+1. Baixe ou clone o repositório:
 
    ```bash
    git clone https://github.com/vttorador90/kde-plasma-liquid-glass-rice.git
@@ -97,7 +97,3 @@ Os autores e as licenças dos componentes de terceiros estão listados em [CREDI
 - [Créditos e licenças](CREDITS.md)
 - [Contribuição e manutenção do pacote](CONTRIBUTING.md)
 - [Licença do instalador e da documentação](LICENSE)
-
-## Estado do repositório
-
-O repositório permanece **privado** até que o proprietário decida torná-lo público. A publicação pública também exige revisar as licenças e os avisos dos componentes incluídos em `visual.tar.xz`.

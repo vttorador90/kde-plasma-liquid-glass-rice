@@ -30,14 +30,12 @@ O instalador cria um backup dos destinos que ele substituir, mas é prudente gua
 
 ### Opção A — Git
 
-Se você tem Git instalado e acesso ao repositório:
+Se você tem Git instalado:
 
 ```bash
 git clone https://github.com/vttorador90/kde-plasma-liquid-glass-rice.git
 cd kde-plasma-liquid-glass-rice
 ```
-
-Se o repositório ainda estiver privado, apenas contas autorizadas conseguirão cloná-lo. Quando ele estiver público, o mesmo endereço poderá ser usado por qualquer pessoa.
 
 ### Opção B — baixar pelo GitHub
 
